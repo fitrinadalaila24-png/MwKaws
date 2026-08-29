@@ -1,0 +1,30 @@
+* {
+    font-family: sans-serif; /*sets all text to sans-serif font*/
+}
+
+main {
+    display: flex; /* flex display, extremely flexible! */
+    flex-direction: column;
+    /*A makes <main> content stack from top to bottom, row makes it left to right */
+    align-items: center; /* centers content vertically (top down) */
+    justify-items: center; /* centers content horizontally (left right) */
+}
+
+body { 
+     background-color: #59B4ED; /* sets your entire pages color to slate blue */  /* sets your entire pages color to slate blue */
+     color: #ffffff; /* sets text (and others) color to white */
+}
+h1 {
+    font-size: 60px; /* sets font size */
+    margin: 0; /* clears the buffer outside of the element that spaces itself from others */
+    margin-top: 60px; /* overrides previous margin so top has a 60px buffer space towards its container borders */
+}
+h2 {
+    font-style: italic; /* makes text lean slightly */
+    font-weight: 500; /* makes text bolder by modifying its thickness value */
+}
+
+img {
+    width: 400px; /* sets image width to 400px */
+    border-radius: 20px; /* rounds the corners of the image by 20 px */
+}
